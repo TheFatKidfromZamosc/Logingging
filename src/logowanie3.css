@@ -1,0 +1,76 @@
+
+body{
+    font-family: sans-serif;
+}
+#containter{
+
+    height: 300px;
+    width: 500px;
+    border: 1px solid blue;
+    border-radius: 30px;
+}
+#logo2 img{
+    float: left;
+    margin: 20px;
+    height: 30px;
+    width: 30px;
+    margin-bottom: 3px;
+    
+}
+#lvl1{
+    width: 100%;
+    height: 50px;
+    clear: both;
+ align-content: center;
+ margin-bottom: 10px;
+}
+#email{
+    align-self: center;
+    height: 50px;
+    width: 200px;
+   height: 50px;
+   align-content: center ;
+}
+#loggg{
+    float: left;
+    margin-left: 10px;
+}
+
+#lvl2{
+    width: 100%;
+    height: 50px;
+    clear: both;
+
+}
+#Gmail{
+    float: left;
+    height: 50px;
+    margin-left: 10px;
+}
+#forgor{
+    float: left;
+   margin-left: 30%;
+   height: 50px;
+   align-content: center ;
+}
+#disclamer{
+    font-size: small;
+    margin-bottom: 20px;
+}
+#buttons{
+    float: right;
+    margin-right: 40px;
+}
+#buttons button{
+    padding: 20px;
+    border-radius: 30px;
+    color: white;
+    font-size: 20;
+    background-color: blue;
+    border-color: blue;
+
+}
+#buttons a{
+    color: blue;
+    margin-right: 30px;
+}
